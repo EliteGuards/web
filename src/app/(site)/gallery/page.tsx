@@ -10,8 +10,8 @@ import { imageUrl, isSvg } from "@/lib/images";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Gallery",
-  description: `Photos of ${site.name} officers, patrols, events and training in action.`,
+  title: "Our Security Officers at Work",
+  description: `Photos of ${site.name} security officers on patrol, at events and in training across Houston and Fort Bend County, Texas.`,
   path: "/gallery",
 });
 

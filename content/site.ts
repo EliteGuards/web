@@ -19,7 +19,7 @@ export const site = {
   subTagline: "Professional Security Solutions You Can Depend On.",
 
   description:
-    "Elite Guards provides licensed, professionally trained unarmed and armed security officers, mobile patrols, personal protection, fire watch and emergency response security across Texas.",
+    "Elite Guards provides trained unarmed and armed security guards, mobile patrols, fire watch and personal protection in Houston, Richmond, Sugar Land and Katy.",
 
   /**
    * Public site URL, used for canonical links, sitemap and Open Graph.
@@ -50,7 +50,10 @@ export const site = {
     /** ISO 3166-1 alpha-2 code used in JSON-LD, e.g. "US", "GB", "NG". */
     countryCode: "US",
     /** Free-text description of the area you cover. */
-    serviceArea: "Texas", // TODO: PLACEHOLDER (narrow to cities/regions if needed)
+    serviceArea: "Greater Houston",
+    /** Cities named in search-engine data (areaServed). Keep to places you actually cover. */
+    serviceCities: ["Houston", "Richmond", "Sugar Land", "Katy", "Missouri City", "Rosenberg"],
+    serviceCounties: ["Fort Bend County", "Harris County"],
     /** Optional coordinates for JSON-LD. Leave null if unknown. */
     geo: null as { lat: number; lng: number } | null, // TODO: PLACEHOLDER
   },

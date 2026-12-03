@@ -9,8 +9,8 @@ import { NOT_SURE } from "@/lib/validation/submissions";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Request a Security Quote",
-  description: `Request a free security assessment and quote from ${site.name}. Tell us what you need to protect and we'll respond within one business day.`,
+  title: "Request a Free Security Quote",
+  description: `Get a free security assessment and quote from ${site.name} in Houston. Tell us what needs protecting and we'll reply within one business day.`,
   path: "/request-service",
 });
 

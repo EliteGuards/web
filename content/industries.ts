@@ -31,6 +31,8 @@ export interface Industry {
   title: string;
   /** Page heading (H1). */
   headline: string;
+  /** Search result title (before \" | Elite Guards\") and meta description. */
+  seo: { title: string; description: string };
   tagline: string;
   icon: IndustryIcon;
   /** One-line summary for cards and meta descriptions. */
@@ -53,7 +55,12 @@ export const industries: Industry[] = [
     slug: "commercial",
     image: stock("1497366216548-37526070297c"),
     title: "Commercial Properties",
-    headline: "Commercial Security Guard Services in Texas",
+    headline: "Commercial Security Guard Services in Houston, TX",
+    seo: {
+      title: "Commercial Security Guards in Houston, TX",
+      description:
+        "Security guards for Houston offices, business parks and multi-tenant buildings: lobby security, access control, patrols and after-hours cover. Get a quote.",
+    },
     tagline: "Protecting Businesses, Employees, Customers, and Commercial Properties.",
     icon: "building",
     summary: "Security for offices, business parks, plazas and multi-tenant buildings.",
@@ -107,7 +114,12 @@ export const industries: Industry[] = [
     slug: "residential",
     image: stock("1545324418-cc1a3fa10c00"),
     title: "Residential Communities",
-    headline: "Residential Security Guard Services in Texas",
+    headline: "Residential Security Guard Services in Houston, TX",
+    seo: {
+      title: "Apartment & HOA Security in Houston, TX",
+      description:
+        "Security for Houston-area apartments, gated communities, condos and HOAs: gate and access control, patrols and courteous officers. Request a free assessment.",
+    },
     tagline: "Helping Create Safer Residential Communities.",
     icon: "home",
     summary: "Security for apartments, gated communities, condominiums and HOAs.",
@@ -160,7 +172,12 @@ export const industries: Industry[] = [
     slug: "construction",
     image: stock("1541888946425-d81bb19240f5"),
     title: "Construction Sites",
-    headline: "Construction Site Security Guard Services in Texas",
+    headline: "Construction Site Security Guard Services in Houston, TX",
+    seo: {
+      title: "Construction Site Security in Houston, TX",
+      description:
+        "Construction site security in Houston: access control, overnight and weekend guards, patrols and theft deterrence for equipment and materials. Get a quote.",
+    },
     tagline: "Protecting Construction Projects, Equipment, Materials, and Property.",
     icon: "hard-hat",
     summary: "Access control, patrols and overnight coverage for active projects.",
@@ -213,7 +230,12 @@ export const industries: Industry[] = [
     slug: "industrial",
     image: stock("1581091226825-a6a2a5aee158"),
     title: "Industrial Facilities",
-    headline: "Industrial Security Guard Services in Texas",
+    headline: "Industrial Security Guard Services in Houston, TX",
+    seo: {
+      title: "Industrial Security Guards in Houston, TX",
+      description:
+        "Security guards for Houston manufacturing plants, processing facilities and industrial parks: gate control, patrols and incident reporting. Free assessment.",
+    },
     tagline: "Protecting Industrial Operations, Facilities, Personnel, and Assets.",
     icon: "factory",
     summary: "Security for manufacturing plants, processing sites and industrial parks.",
@@ -268,7 +290,12 @@ export const industries: Industry[] = [
     slug: "petrochemical",
     image: stock("1516937941344-00b4e0337589"),
     title: "Petrochemical Facilities",
-    headline: "Petrochemical Security Guard Services in Texas",
+    headline: "Petrochemical Security Guard Services in Houston, TX",
+    seo: {
+      title: "Petrochemical Security Guards in Houston, TX",
+      description:
+        "Site-specific security for Houston refineries, petrochemical plants and energy facilities: gate access, patrols, fire watch and reporting. Request a quote.",
+    },
     tagline: "Professional Security for Critical Industrial and Energy Environments.",
     icon: "fuel",
     summary: "Site-specific security for refineries, plants and energy infrastructure.",
@@ -324,7 +351,12 @@ export const industries: Industry[] = [
     slug: "pharmaceutical",
     image: stock("1532187863486-abf9dbad1b69"),
     title: "Pharmaceutical Facilities",
-    headline: "Pharmaceutical Security Guard Services in Texas",
+    headline: "Pharmaceutical Security Guard Services in Houston, TX",
+    seo: {
+      title: "Pharmaceutical Security Guards in Houston, TX",
+      description:
+        "Controlled-access security for Houston pharmaceutical, biotech and laboratory facilities: visitor screening, patrols and asset protection. Free assessment.",
+    },
     tagline: "Protecting Sensitive Facilities, Personnel, and Valuable Assets.",
     icon: "flask",
     summary: "Controlled-access security for pharmaceutical, biotech and lab facilities.",
@@ -379,7 +411,12 @@ export const industries: Industry[] = [
     slug: "schools",
     image: stock("1562774053-701939374585"),
     title: "Schools and Educational Institutions",
-    headline: "School Security Guard Services in Texas",
+    headline: "School Security Guard Services in Houston, TX",
+    seo: {
+      title: "School Security Guards in Houston, TX",
+      description:
+        "School security guards in Houston for campuses and colleges: visitor management, access control and event security for safer learning. Free assessment.",
+    },
     tagline: "Supporting Safer Learning Environments for Students, Faculty, and Visitors.",
     icon: "graduation-cap",
     summary: "Campus access, visitor management and event security for schools and colleges.",
@@ -457,7 +494,12 @@ export const industries: Industry[] = [
     slug: "retail",
     image: stock("1441986300917-64674bd600d8"),
     title: "Retail and Shopping Centers",
-    headline: "Retail Security Guard Services in Texas",
+    headline: "Retail Security Guard Services in Houston, TX",
+    seo: {
+      title: "Retail Security Guards in Houston, TX",
+      description:
+        "Retail security guards in Houston for stores, malls and shopping plazas: visible, customer-friendly officers who help deter theft. Request a free quote.",
+    },
     tagline: "Protecting Retail Businesses, Customers, Employees, and Merchandise.",
     icon: "shopping-bag",
     summary: "Visible, customer-friendly security for stores, malls and retail plazas.",
@@ -512,7 +554,12 @@ export const industries: Industry[] = [
     slug: "healthcare",
     image: stock("1519494026892-80bbd2d6fd0d"),
     title: "Healthcare Facilities",
-    headline: "Healthcare Security Guard Services in Texas",
+    headline: "Healthcare Security Guard Services in Houston, TX",
+    seo: {
+      title: "Hospital & Clinic Security in Houston, TX",
+      description:
+        "Healthcare security in Houston for hospitals, clinics and medical buildings: patient-aware officers for entrances, parking and visitors. Free assessment.",
+    },
     tagline: "Supporting Safer Healthcare Environments.",
     icon: "hospital",
     summary: "Patient-aware security for hospitals, clinics and medical buildings.",
@@ -567,7 +614,12 @@ export const industries: Industry[] = [
     slug: "hospitality",
     image: stock("1566073771259-6a8506099945"),
     title: "Hospitality and Hotels",
-    headline: "Hotel and Hospitality Security Services in Texas",
+    headline: "Hotel and Hospitality Security Services in Houston, TX",
+    seo: {
+      title: "Hotel Security Guards in Houston, TX",
+      description:
+        "Hotel security guards in Houston: discreet, guest-focused officers for lobbies, parking, events and overnight patrols at hotels and resorts. Get a quote.",
+    },
     tagline: "Professional Security for Hotels, Guests, Employees, and Visitors.",
     icon: "hotel",
     summary: "Discreet, guest-focused security for hotels, resorts and venues.",
@@ -621,7 +673,12 @@ export const industries: Industry[] = [
     slug: "government",
     image: stock("1555848962-6e79363ec58f"),
     title: "Government and Municipal Facilities",
-    headline: "Government Security Guard Services in Texas",
+    headline: "Government Security Guard Services in Houston, TX",
+    seo: {
+      title: "Government Security Guards in Houston, TX",
+      description:
+        "Private security support for Houston-area municipal and public-sector facilities: access control, visitor management and patrols. Request an assessment.",
+    },
     tagline: "Professional Security Support for Public-Sector Facilities.",
     icon: "landmark",
     summary: "Private security support for qualifying municipal and public-sector properties.",
@@ -686,7 +743,12 @@ export const industries: Industry[] = [
     slug: "warehouses",
     image: stock("1553413077-190dd305871c"),
     title: "Warehouses and Distribution Centers",
-    headline: "Warehouse Security Guard Services in Texas",
+    headline: "Warehouse Security Guard Services in Houston, TX",
+    seo: {
+      title: "Warehouse Security Guards in Houston, TX",
+      description:
+        "Warehouse security in Houston: dock and gate control, inventory protection, yard patrols and overnight guards for logistics operations. Request a free quote.",
+    },
     tagline: "Protecting Inventory, Equipment, Employees, and Distribution Operations.",
     icon: "warehouse",
     summary: "Dock, gate and inventory security for logistics and fulfillment operations.",
@@ -740,7 +802,12 @@ export const industries: Industry[] = [
     slug: "churches",
     image: stock("1438032005730-c779502df39b"),
     title: "Churches and Religious Institutions",
-    headline: "Church and Religious Facility Security Services in Texas",
+    headline: "Church and Religious Facility Security Services in Houston, TX",
+    seo: {
+      title: "Church Security Guards in Houston, TX",
+      description:
+        "Church security guards in Houston: respectful, trained officers for worship services, parking lots and special events at places of worship. Free assessment.",
+    },
     tagline: "Helping Protect Congregations, Staff, Visitors, and Worship Facilities.",
     icon: "church",
     summary: "Respectful security for places of worship, services and special events.",
@@ -794,7 +861,12 @@ export const industries: Industry[] = [
     slug: "special-events",
     image: stock("1492684223066-81342ee5ff30"),
     title: "Special Events",
-    headline: "Event Security Guard Services in Texas",
+    headline: "Event Security Guard Services in Houston, TX",
+    seo: {
+      title: "Event Security Guards in Houston, TX",
+      description:
+        "Event security guards in Houston for corporate events, concerts, festivals and private functions: crowd management and access control. Request a quote.",
+    },
     tagline: "Professional Security for Events, Guests, Organizers, and Venues.",
     icon: "ticket",
     summary: "Planned security for corporate events, concerts, festivals and private functions.",

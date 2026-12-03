@@ -8,8 +8,8 @@ import { ServiceShowcaseCard } from "@/components/site/service-showcase-card";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Security Services",
-  description: `Unarmed and armed security guards, foot and vehicle mobile patrol, personal protection, fire watch and emergency response security from ${site.name} in Texas.`,
+  title: "Security Guard Services in Houston, TX",
+  description: `Unarmed and armed guards, mobile patrol, personal protection, fire watch and emergency response from ${site.name} across Houston and Fort Bend County.`,
   path: "/services",
 });
 

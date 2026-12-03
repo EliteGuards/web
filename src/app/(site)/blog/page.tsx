@@ -7,8 +7,8 @@ import { PageHero } from "@/components/site/page-hero";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Security Blog",
-  description: `Practical security advice, industry insight and company news from ${site.name}.`,
+  title: "Security Tips, Advice & News",
+  description: `Practical security advice, industry insight and company news from ${site.name}, a security guard company serving Greater Houston, TX.`,
   path: "/blog",
 });
 

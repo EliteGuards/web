@@ -7,8 +7,9 @@ import { getService } from "@content/services";
 import { CheckList, ContentSections } from "@/components/site/content-sections";
 import { CtaBand } from "@/components/site/cta-band";
 import { industryIcons, serviceIcons } from "@/components/site/icons";
+import { JsonLd } from "@/components/site/json-ld";
 import { PageHero } from "@/components/site/page-hero";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, serviceJsonLd } from "@/lib/seo";
 
 export function generateStaticParams() {
   return industries.map((i) => ({ slug: i.slug }));
@@ -19,8 +20,8 @@ export async function generateMetadata({ params }: PageProps<"/industries/[slug]
   const industry = getIndustry(slug);
   if (!industry) return {};
   return pageMetadata({
-    title: industry.headline,
-    description: industry.summary,
+    title: industry.seo.title,
+    description: industry.seo.description,
     path: `/industries/${industry.slug}`,
     defaultImage: false,
   });
@@ -37,6 +38,15 @@ export default async function IndustryPage({ params }: PageProps<"/industries/[s
 
   return (
     <>
+      <JsonLd
+        data={serviceJsonLd({
+          name: industry.headline,
+          serviceType: "Security guard services",
+          audience: industry.title,
+          description: industry.seo.description,
+          path: `/industries/${industry.slug}`,
+        })}
+      />
       <PageHero
         currentPath={`/industries/${industry.slug}`}
         eyebrow="Industries we serve"

@@ -16,7 +16,7 @@ import { imageUrl, isSvg } from "@/lib/images";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: `${site.name} | ${site.tagline}`,
+  title: `Security Guard Company in Houston, TX | ${site.name}`,
   description: site.description,
   path: "/",
   absoluteTitle: true,
@@ -83,13 +83,14 @@ export default function HomePage() {
 
         <div className="container-site flex flex-col justify-between pt-8 sm:pt-12 lg:min-h-[min(88dvh,52rem)] lg:pt-28">
           <div className="max-w-3xl">
-            <p className="eyebrow kicker text-accent">Private security · {site.address.serviceArea}</p>
-            <h1 id="hero-title" className="h-display mt-6 text-6xl text-balance sm:text-7xl lg:text-8xl">
-              {site.tagline}
+            <h1 id="hero-title">
+              {/* The label is part of the heading so search engines read "what + where", not just the slogan. */}
+              <span className="eyebrow kicker text-accent">Security guard company · {site.address.serviceArea}</span>
+              <span className="h-display mt-6 block text-6xl text-balance sm:text-7xl lg:text-8xl">{site.tagline}</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-slate-100/85 sm:text-xl">
               {site.subTagline} Unarmed and armed officers, mobile patrols, personal protection,
-              fire watch and emergency response for properties across Texas.
+              fire watch and emergency response for properties across Houston and Fort Bend County.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link href="/request-service" className="btn btn-accent">

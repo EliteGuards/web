@@ -77,7 +77,7 @@ export function localBusinessJsonLd() {
     description: site.description,
     slogan: site.tagline,
     url: site.url,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl(site.logo || "/icon.png"),
     image: absoluteUrl("/opengraph-image"),
     telephone: site.contact.phoneHref,
     email: site.contact.email,
@@ -94,7 +94,7 @@ export function localBusinessJsonLd() {
       ? { geo: { "@type": "GeoCoordinates", latitude: site.address.geo.lat, longitude: site.address.geo.lng } }
       : {}),
     hasMap: mapsUrl,
-    areaServed: site.address.serviceArea,
+    areaServed: areaServedJsonLd(),
     // Operations run around the clock.
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
@@ -117,6 +117,42 @@ export function localBusinessJsonLd() {
         },
       })),
     },
+  };
+}
+
+/** Cities and counties served, as schema.org places (shared by business and service data). */
+function areaServedJsonLd() {
+  return [
+    ...site.address.serviceCities.map((name) => ({
+      "@type": "City",
+      name: `${name}, ${site.address.region}`,
+    })),
+    ...site.address.serviceCounties.map((name) => ({
+      "@type": "AdministrativeArea",
+      name: `${name}, ${site.address.region}`,
+    })),
+  ];
+}
+
+/** schema.org Service for a service or industry page, linked to the business. */
+export function serviceJsonLd(s: {
+  name: string;
+  serviceType: string;
+  description: string;
+  path: string;
+  /** Who the service is for, e.g. "Construction Sites". */
+  audience?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: s.name,
+    serviceType: s.serviceType,
+    description: s.description,
+    url: absoluteUrl(s.path),
+    provider: { "@id": absoluteUrl("/#business") },
+    areaServed: areaServedJsonLd(),
+    ...(s.audience ? { audience: { "@type": "BusinessAudience", name: s.audience } } : {}),
   };
 }
 

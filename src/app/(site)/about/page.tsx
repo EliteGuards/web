@@ -9,8 +9,8 @@ import { SectionHeading } from "@/components/site/section-heading";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Us",
-  description: `Learn about ${site.name}: our story, our mission and the values that guide every officer on every shift.`,
+  title: "About Our Houston Security Company",
+  description: `Meet ${site.name}, a Richmond, TX security company serving Greater Houston: our story, our mission and the values behind every shift.`,
   path: "/about",
 });
 

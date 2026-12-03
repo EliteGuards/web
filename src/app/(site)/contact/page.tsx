@@ -9,8 +9,8 @@ import { WhatsAppIcon } from "@/components/site/social-icons";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Us",
-  description: `Contact ${site.name}: call ${site.contact.phone}, email ${site.contact.email} or send us a message.`,
+  title: "Contact Our Houston Security Team",
+  description: `Call ${site.contact.phone}, email ${site.contact.email} or message ${site.name} in Richmond, TX. Our operations desk is staffed 24/7.`,
   path: "/contact",
 });
 

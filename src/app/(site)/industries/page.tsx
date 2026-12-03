@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import { industries } from "@content/industries";
 import { images } from "@content/images";
-import { site } from "@content/site";
 import { CtaBand } from "@/components/site/cta-band";
 import { PageHero } from "@/components/site/page-hero";
 import { FeatureCard } from "@/components/site/service-card";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Industries We Serve",
-  description: `${site.name} provides security for commercial, residential, construction, industrial, petrochemical, healthcare, education, retail, hospitality, government and event clients across Texas.`,
+  title: "Industries We Protect in Houston, TX",
+  description: `Security guards for Houston commercial, residential, construction, industrial, petrochemical, healthcare, school, retail, hotel and event clients.`,
   path: "/industries",
 });
 

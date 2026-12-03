@@ -46,6 +46,8 @@ export interface Service {
   title: string;
   /** Page heading (H1). */
   headline: string;
+  /** Search result title (before \" | Elite Guards\") and meta description. */
+  seo: { title: string; description: string };
   /** Three-beat strapline shown under the heading. */
   tagline: string;
   /** One-line summary for cards and meta descriptions. */
@@ -68,7 +70,12 @@ export const services: Service[] = [
     image: "/images/services/unarmed-security-guards.jpg",
     imagePosition: "center 12%",
     title: "Unarmed Security Guards",
-    headline: "Professional Unarmed Security Guard Services in Texas",
+    headline: "Professional Unarmed Security Guard Services in Houston, TX",
+    seo: {
+      title: "Unarmed Security Guards in Houston, TX",
+      description:
+        "Uniformed unarmed security guards in Houston, Richmond, Sugar Land and Katy for access control, patrols and visible deterrence. Request a free assessment.",
+    },
     tagline: "A Visible Security Presence. A Safer Environment. Peace of Mind.",
     summary:
       "Uniformed officers who control access, deter unauthorized activity and keep properties safe and orderly.",
@@ -183,7 +190,12 @@ export const services: Service[] = [
     image: "/images/services/armed-security-guards.jpg",
     imagePosition: "center 4%",
     title: "Armed Security Guards",
-    headline: "Professional Armed Security Guard Services in Texas",
+    headline: "Professional Armed Security Guard Services in Houston, TX",
+    seo: {
+      title: "Armed Security Guards in Houston, TX",
+      description:
+        "Trained armed security officers for Houston businesses, construction sites, warehouses and events. Disciplined, professional protection. Get a free quote.",
+    },
     tagline: "Enhanced Security. Professional Presence. Prepared Protection.",
     summary:
       "Licensed armed officers for properties, operations and events that require an enhanced, disciplined security presence.",
@@ -306,7 +318,12 @@ export const services: Service[] = [
     slug: "mobile-patrol",
     image: "/images/services/foot-and-vehicle-mobile-patrol.png",
     title: "Foot and Vehicle Mobile Patrol",
-    headline: "Foot and Vehicle Mobile Security Patrol Services in Texas",
+    headline: "Foot and Vehicle Mobile Security Patrol Services in Houston, TX",
+    seo: {
+      title: "Mobile Patrol Security in Houston, TX",
+      description:
+        "Scheduled and random foot and vehicle security patrols across Houston and Fort Bend County, with documented patrol reports. Request a free patrol quote.",
+    },
     tagline: "Active Security Monitoring. Visible Deterrence. Reliable Property Protection.",
     summary:
       "Scheduled and randomized vehicle and on-foot patrols that give properties a flexible, documented security presence.",
@@ -449,7 +466,12 @@ export const services: Service[] = [
     slug: "personal-protection",
     image: "/images/services/personal-protection-officers.png",
     title: "Personal Protection Officers",
-    headline: "Professional Personal Protection Officer Services in Texas",
+    headline: "Professional Personal Protection Officer Services in Houston, TX",
+    seo: {
+      title: "Personal Protection Officers in Houston, TX",
+      description:
+        "Discreet personal and executive protection officers in Houston for business leaders, public figures and families. Request a confidential consultation.",
+    },
     tagline: "Discreet Protection. Professional Conduct. Personal Security.",
     summary:
       "Dedicated, discreet protection for executives, public figures and individuals with elevated security concerns.",
@@ -573,7 +595,12 @@ export const services: Service[] = [
     slug: "fire-watch",
     image: "/images/services/fire-watch-security.png",
     title: "Fire Watch Security",
-    headline: "Professional Fire Watch Security Services in Texas",
+    headline: "Professional Fire Watch Security Services in Houston, TX",
+    seo: {
+      title: "Fire Watch Security Guards in Houston, TX",
+      description:
+        "Trained fire watch guards in Houston for fire alarm or sprinkler outages, hot work and construction sites, with documented rounds. Request fire watch.",
+    },
     tagline: "Vigilant Monitoring. Early Detection. Responsible Reporting.",
     summary:
       "Trained fire watch personnel who monitor, document and report during fire protection system impairments and hot work.",
@@ -696,7 +723,12 @@ export const services: Service[] = [
     slug: "emergency-response",
     image: "/images/services/emergency-response-security.png",
     title: "Emergency Response Security",
-    headline: "Emergency Response Security Services in Texas",
+    headline: "Emergency Response Security Services in Houston, TX",
+    seo: {
+      title: "Emergency Security Response in Houston, TX",
+      description:
+        "Short-notice emergency security in Houston after break-ins, damage, alarm failures or other incidents. Call 24/7 to get officers on your property.",
+    },
     tagline: "Rapid Coordination. Professional Security Support. Prepared Response.",
     summary:
       "Short-notice security coverage after break-ins, damage, system failures and other unexpected incidents.",

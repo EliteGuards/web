@@ -8,8 +8,9 @@ import { ContentSections } from "@/components/site/content-sections";
 import { CtaBand } from "@/components/site/cta-band";
 import { industryIcons, serviceIcons } from "@/components/site/icons";
 import { PageHero } from "@/components/site/page-hero";
+import { JsonLd } from "@/components/site/json-ld";
 import { FeatureCard } from "@/components/site/service-card";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, serviceJsonLd } from "@/lib/seo";
 
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
@@ -20,8 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/services/[slug]">
   const service = getService(slug);
   if (!service) return {};
   return pageMetadata({
-    title: service.headline,
-    description: service.summary,
+    title: service.seo.title,
+    description: service.seo.description,
     path: `/services/${service.slug}`,
     defaultImage: false,
   });
@@ -39,6 +40,14 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
   return (
     <>
+      <JsonLd
+        data={serviceJsonLd({
+          name: service.title,
+          serviceType: service.title,
+          description: service.seo.description,
+          path: `/services/${service.slug}`,
+        })}
+      />
       <PageHero
         currentPath={`/services/${service.slug}`}
         eyebrow="Security services"
