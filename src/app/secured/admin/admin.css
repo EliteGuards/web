@@ -1,0 +1,35 @@
+/*
+ * Admin-only design tokens for shadcn/ui. Imported by the admin layouts only.
+ * Scoped with body:has(.admin-root) so values also reach Radix portals
+ * (dialogs, menus, toasts) that render outside the admin container,
+ * and never leak into the public site.
+ * The matching Tailwind colour names are registered in globals.css.
+ */
+body:has(.admin-root) {
+  --background: #ffffff;
+  --foreground: #0e1e36;
+  --card: #ffffff;
+  --card-foreground: #0e1e36;
+  --popover: #ffffff;
+  --popover-foreground: #0e1e36;
+  --primary: #182b48;
+  --primary-foreground: #ffffff;
+  --secondary: #e9eef3;
+  --secondary-foreground: #0e1e36;
+  --muted: #f1f4f8;
+  --muted-foreground: #4b5a6a;
+  /* shadcn's "accent" is a neutral hover colour; the site's gold accent is overridden here only. */
+  --color-accent: #e9eef3;
+  --accent-foreground: #0e1e36;
+  --destructive: #b91c1c;
+  --border: #d5dde6;
+  --input: #8a97a6;
+  --ring: #2c4a72;
+
+  background-color: #f5f7fa;
+  color: var(--foreground);
+}
+
+body:has(.admin-root) * {
+  border-color: var(--border);
+}
