@@ -59,7 +59,7 @@ export const site = {
   },
 
   /** License or registration number. Empty = hidden. */
-  license: "", // TODO: PLACEHOLDER (e.g. "PSA Licence No. 12345")
+  license: "License No. B32304301",
 
   hours: {
     office: "Mon–Fri, 8:00am – 6:00pm", // TODO: PLACEHOLDER
